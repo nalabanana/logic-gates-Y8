@@ -1,0 +1,6 @@
+{
+  "name": "LogicGate Lab",
+  "description": "Interactive Year 8 UK Computing platform to learn AND, OR, and NOT logic gates, truth tables, scenario circuits, and complex drag-and-drop simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
